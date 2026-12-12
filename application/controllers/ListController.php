@@ -62,7 +62,12 @@ class ListController extends MonitoringAwareController
             $this->backend->select()->from('hoststatus', ['host_name'])
         );
 
-        $hostsQuery->applyFilter(Filter::expression('host_perfdata', '!=', ''));
+        // Objects without performance data are skipped as they usually have no graphs. An object's
+        // "Load all graphs" link (graphs_limit=-1) however targets an object which is known to have
+        // graphs. Its latest check result may lack performance data (e.g. agent not connected).
+        if (! $this->allGraphsRequested()) {
+            $hostsQuery->applyFilter(Filter::expression('host_perfdata', '!=', ''));
+        }
 
         $this->view->baseUrl = $baseUrl = Url::fromPath('monitoring/host/show');
         TimeRangePickerTools::copyAllRangeParameters(
@@ -120,7 +125,12 @@ class ListController extends MonitoringAwareController
             $this->backend->select()->from('servicestatus', ['host_name', 'service_description'])
         );
 
-        $servicesQuery->applyFilter(Filter::expression('service_perfdata', '!=', ''));
+        // Objects without performance data are skipped as they usually have no graphs. An object's
+        // "Load all graphs" link (graphs_limit=-1) however targets an object which is known to have
+        // graphs. Its latest check result may lack performance data (e.g. agent not connected).
+        if (! $this->allGraphsRequested()) {
+            $servicesQuery->applyFilter(Filter::expression('service_perfdata', '!=', ''));
+        }
 
         $this->view->hostBaseUrl = $hostBaseUrl = Url::fromPath('monitoring/host/show');
         TimeRangePickerTools::copyAllRangeParameters(
