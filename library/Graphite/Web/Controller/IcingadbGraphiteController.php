@@ -41,6 +41,20 @@ class IcingadbGraphiteController extends CompatController
     }
 
     /**
+     * Get whether all graphs of the listed objects have been requested (graphs_limit < 1)
+     *
+     * This is what the "Load all graphs" link of a monitored object's graphs does.
+     *
+     * @return bool
+     */
+    protected function allGraphsRequested(): bool
+    {
+        $url = $this->getRequest()->getUrl();
+
+        return $url->hasParam('graphs_limit') && (int) $url->getParam('graphs_limit') < 1;
+    }
+
+    /**
      * Get the filter created from query string parameters
      *
      * @return Filter\Rule

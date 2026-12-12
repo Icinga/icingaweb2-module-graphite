@@ -47,7 +47,12 @@ class HostsController extends IcingadbGraphiteController
         $db = $this->getDb();
 
         $hosts = Host::on($db)->with('state');
-        $hosts->filter(Filter::like('state.performance_data', '*'));
+        // Objects without performance data are skipped as they usually have no graphs. An object's
+        // "Load all graphs" link (graphs_limit=-1) however targets an object which is known to have
+        // graphs. Its latest check result may lack performance data (e.g. agent not connected).
+        if (! $this->allGraphsRequested()) {
+            $hosts->filter(Filter::like('state.performance_data', '*'));
+        }
 
         $this->applyRestrictions($hosts);
 
