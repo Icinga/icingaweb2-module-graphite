@@ -14,5 +14,6 @@ jobs:
     with:
       dependencies: |
         {
-          "./vendor/icingaweb2-modules/icingadb" : "https://github.com/Icinga/icingadb-web.git"
+          "./vendor/icingaweb2-modules/icingadb" : "https://github.com/Icinga/icingadb-web.git",
+          "./vendor/icingaweb2-modules/monitoring" : "https://github.com/Icinga/icingaweb2-module-monitoring.git"
         }
