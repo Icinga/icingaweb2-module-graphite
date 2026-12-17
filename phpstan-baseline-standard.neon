@@ -1,746 +1,1405 @@
 parameters:
 	ignoreErrors:
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Clicommands\\\\Icinga2Command\\:\\:cartesianProduct\\(\\) has parameter \\$input with no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Clicommands\\Icinga2Command\:\:cartesianProduct\(\) has parameter \$input with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: application/clicommands/Icinga2Command.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Clicommands\\\\Icinga2Command\\:\\:cartesianProduct\\(\\) return type has no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Clicommands\\Icinga2Command\:\:cartesianProduct\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: application/clicommands/Icinga2Command.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Clicommands\\\\Icinga2Command\\:\\:configAction\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Clicommands\\Icinga2Command\:\:configAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/clicommands/Icinga2Command.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\ConfigController\\:\\:advancedAction\\(\\) has no return type specified\\.$#"
+			message: '#^Parameter \#1 \$input of method Icinga\\Module\\Graphite\\Clicommands\\Icinga2Command\:\:cartesianProduct\(\) expects array\<array\>, array\<string, int\|list\<string\>\|string\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/clicommands/Icinga2Command.php
+
+		-
+			message: '#^Parameter \#1 \$variables of method Icinga\\Module\\Graphite\\Util\\MacroTemplate\:\:resolve\(\) expects array\<string\>, array given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/clicommands/Icinga2Command.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\ConfigController\:\:advancedAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/ConfigController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\ConfigController\\:\\:backendAction\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\ConfigController\:\:backendAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/ConfigController.php
 
 		-
-			message: "#^Cannot access offset string on mixed\\.$#"
+			message: '#^Parameter \#1 \$config of method Icinga\\Forms\\ConfigForm\:\:setIniConfig\(\) expects Icinga\\Application\\Config, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: application/controllers/ConfigController.php
+
+		-
+			message: '#^Cannot access offset string on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
 			count: 2
 			path: application/controllers/GraphController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\GraphController\\:\\:hostAction\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\GraphController\:\:hostAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/GraphController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\GraphController\\:\\:serviceAction\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\GraphController\:\:serviceAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/GraphController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\GraphController\\:\\:supplyImage\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\GraphController\:\:supplyImage\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/GraphController.php
 
 		-
-			message: "#^Parameter \\#2 \\$value of static method ipl\\\\Stdlib\\\\Filter\\:\\:equal\\(\\) expects array\\|bool\\|float\\|int\\|string, mixed given\\.$#"
-			count: 3
+			message: '#^Parameter \#1 \$callback of function array_map expects \(callable\(mixed\)\: mixed\)\|null, ''rawurldecode'' given\.$#'
+			identifier: argument.type
+			count: 1
 			path: application/controllers/GraphController.php
 
 		-
-			message: "#^Parameter \\#3 \\$obscuredCheckCommand of method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\GraphController\\:\\:supplyImage\\(\\) expects string\\|null, mixed given\\.$#"
+			message: '#^Parameter \#3 \$obscuredCheckCommand of method Icinga\\Module\\Graphite\\Controllers\\GraphController\:\:supplyImage\(\) expects string\|null, mixed given\.$#'
+			identifier: argument.type
 			count: 2
 			path: application/controllers/GraphController.php
 
 		-
-			message: "#^Property Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\GraphController\\:\\:\\$graphParams \\(array\\<string\\>\\) does not accept array\\.$#"
+			message: '#^Property Icinga\\Module\\Graphite\\Controllers\\GraphController\:\:\$graphParams \(array\<string\>\) does not accept array\<mixed\>\.$#'
+			identifier: assign.propertyType
 			count: 1
 			path: application/controllers/GraphController.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Web\\\\View\\:\\:protectId\\(\\)\\.$#"
+			message: '#^Binary operation "\." between non\-falsy\-string and mixed results in an error\.$#'
+			identifier: binaryOp.invalid
 			count: 1
 			path: application/controllers/HostsController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\HostsController\\:\\:completeAction\\(\\) has no return type specified\\.$#"
+			message: '#^Call to an undefined method Icinga\\Web\\View\:\:protectId\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: application/controllers/HostsController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\HostsController\\:\\:indexAction\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\HostsController\:\:completeAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/HostsController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\HostsController\\:\\:searchEditorAction\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\HostsController\:\:indexAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/HostsController.php
 
 		-
-			message: "#^Parameter \\#2 \\$value of static method ipl\\\\Stdlib\\\\Filter\\:\\:equal\\(\\) expects array\\|bool\\|float\\|int\\|string, mixed given\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\HostsController\:\:searchEditorAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/HostsController.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Web\\\\View\\:\\:protectId\\(\\)\\.$#"
+			message: '#^Parameter \#1 \$string of function urldecode expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/HostsController.php
+
+		-
+			message: '#^Parameter \#1 \$url of method Icinga\\Web\\Controller\\ActionController\:\:redirectNow\(\) expects Icinga\\Web\\Url\|string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/HostsController.php
+
+		-
+			message: '#^Binary operation "\." between non\-falsy\-string and mixed results in an error\.$#'
+			identifier: binaryOp.invalid
 			count: 1
 			path: application/controllers/ListController.php
 
 		-
-			message: "#^Cannot access property \\$host_name on mixed\\.$#"
+			message: '#^Call to an undefined method Icinga\\Web\\View\:\:protectId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Cannot access property \$host_name on mixed\.$#'
+			identifier: property.nonObject
 			count: 2
 			path: application/controllers/ListController.php
 
 		-
-			message: "#^Cannot access property \\$service_description on mixed\\.$#"
+			message: '#^Cannot access property \$service_description on mixed\.$#'
+			identifier: property.nonObject
 			count: 1
 			path: application/controllers/ListController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\ListController\\:\\:addTitleTab\\(\\) has no return type specified\\.$#"
-			count: 1
-			path: application/controllers/ListController.php
-
-		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\ListController\\:\\:filterQuery\\(\\) has no return type specified\\.$#"
-			count: 1
-			path: application/controllers/ListController.php
-
-		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\ListController\\:\\:hostsAction\\(\\) has no return type specified\\.$#"
-			count: 1
-			path: application/controllers/ListController.php
-
-		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\ListController\\:\\:servicesAction\\(\\) has no return type specified\\.$#"
-			count: 1
-			path: application/controllers/ListController.php
-
-		-
-			message: "#^Parameter \\#1 \\$rule of static method ipl\\\\Web\\\\Filter\\\\QueryString\\:\\:render\\(\\) expects ipl\\\\Stdlib\\\\Filter\\\\Rule, ipl\\\\Stdlib\\\\Filter\\\\Rule\\|false given\\.$#"
+			message: '#^Cannot call method setParam\(\) on mixed\.$#'
+			identifier: method.nonObject
 			count: 2
 			path: application/controllers/ListController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\MonitoringGraphController\\:\\:hostAction\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\ListController\:\:addTitleTab\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\ListController\:\:filterQuery\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\ListController\:\:hostsAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\ListController\:\:servicesAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Parameter \#1 \$filter of method Icinga\\Module\\Monitoring\\DataView\\DataView\:\:applyFilter\(\) expects Icinga\\Data\\Filter\\Filter, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Parameter \#1 \$rule of static method ipl\\Web\\Filter\\QueryString\:\:render\(\) expects ipl\\Stdlib\\Filter\\Rule, ipl\\Stdlib\\Filter\\Rule\|false given\.$#'
+			identifier: argument.type
+			count: 2
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Parameter \#1 \$string of function urlencode expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Parameter \#1 \$string of static method ipl\\Web\\Filter\\QueryString\:\:parse\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Parameter \#1 \$url of method Icinga\\Web\\Controller\\ActionController\:\:redirectNow\(\) expects Icinga\\Web\\Url\|string, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Parameter \#2 \$host of class Icinga\\Module\\Monitoring\\Object\\Host constructor expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Parameter \#2 \$host of class Icinga\\Module\\Monitoring\\Object\\Service constructor expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Parameter \#3 \$service of class Icinga\\Module\\Monitoring\\Object\\Service constructor expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/ListController.php
+
+		-
+			message: '#^Cannot access property \$host_check_command on mixed\.$#'
+			identifier: property.nonObject
 			count: 1
 			path: application/controllers/MonitoringGraphController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\MonitoringGraphController\\:\\:serviceAction\\(\\) has no return type specified\\.$#"
+			message: '#^Cannot access property \$service_check_command on mixed\.$#'
+			identifier: property.nonObject
 			count: 1
 			path: application/controllers/MonitoringGraphController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\MonitoringGraphController\\:\\:supplyImage\\(\\) has no return type specified\\.$#"
+			message: '#^Cannot call method fetchRow\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: application/controllers/MonitoringGraphController.php
+
+		-
+			message: '#^Cannot call method limit\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: application/controllers/MonitoringGraphController.php
+
+		-
+			message: '#^Cannot call method where\(\) on mixed\.$#'
+			identifier: method.nonObject
 			count: 1
 			path: application/controllers/MonitoringGraphController.php
 
 		-
-			message: "#^Parameter \\#2 \\$host of class Icinga\\\\Module\\\\Monitoring\\\\Object\\\\Host constructor expects string, mixed given\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\MonitoringGraphController\:\:hostAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/MonitoringGraphController.php
 
 		-
-			message: "#^Parameter \\#2 \\$host of class Icinga\\\\Module\\\\Monitoring\\\\Object\\\\Service constructor expects string, mixed given\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\MonitoringGraphController\:\:serviceAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/MonitoringGraphController.php
 
 		-
-			message: "#^Parameter \\#3 \\$service of class Icinga\\\\Module\\\\Monitoring\\\\Object\\\\Service constructor expects string, mixed given\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\MonitoringGraphController\:\:supplyImage\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/MonitoringGraphController.php
 
 		-
-			message: "#^Property Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\MonitoringGraphController\\:\\:\\$graphParams \\(array\\<string\\>\\) does not accept array\\.$#"
+			message: '#^Parameter \#1 \$callback of function array_map expects \(callable\(mixed\)\: mixed\)\|null, ''rawurldecode'' given\.$#'
+			identifier: argument.type
 			count: 1
 			path: application/controllers/MonitoringGraphController.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Web\\\\View\\:\\:protectId\\(\\)\\.$#"
+			message: '#^Parameter \#2 \$checkCommand of method Icinga\\Module\\Graphite\\Controllers\\MonitoringGraphController\:\:supplyImage\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: application/controllers/MonitoringGraphController.php
+
+		-
+			message: '#^Parameter \#2 \$host of class Icinga\\Module\\Monitoring\\Object\\Host constructor expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/MonitoringGraphController.php
+
+		-
+			message: '#^Parameter \#2 \$host of class Icinga\\Module\\Monitoring\\Object\\Service constructor expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/MonitoringGraphController.php
+
+		-
+			message: '#^Parameter \#3 \$obscuredCheckCommand of method Icinga\\Module\\Graphite\\Controllers\\MonitoringGraphController\:\:supplyImage\(\) expects string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: application/controllers/MonitoringGraphController.php
+
+		-
+			message: '#^Parameter \#3 \$service of class Icinga\\Module\\Monitoring\\Object\\Service constructor expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/MonitoringGraphController.php
+
+		-
+			message: '#^Property Icinga\\Module\\Graphite\\Controllers\\MonitoringGraphController\:\:\$graphParams \(array\<string\>\) does not accept array\<mixed\>\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: application/controllers/MonitoringGraphController.php
+
+		-
+			message: '#^Binary operation "\." between non\-falsy\-string and mixed results in an error\.$#'
+			identifier: binaryOp.invalid
 			count: 1
 			path: application/controllers/ServicesController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\ServicesController\\:\\:completeAction\\(\\) has no return type specified\\.$#"
+			message: '#^Call to an undefined method Icinga\\Web\\View\:\:protectId\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: application/controllers/ServicesController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\ServicesController\\:\\:indexAction\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\ServicesController\:\:completeAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/ServicesController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Controllers\\\\ServicesController\\:\\:searchEditorAction\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\ServicesController\:\:indexAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/ServicesController.php
 
 		-
-			message: "#^Parameter \\#2 \\$value of static method ipl\\\\Stdlib\\\\Filter\\:\\:equal\\(\\) expects array\\|bool\\|float\\|int\\|string, mixed given\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Controllers\\ServicesController\:\:searchEditorAction\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/controllers/ServicesController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\Config\\\\AdvancedForm\\:\\:createElements\\(\\) has no return type specified\\.$#"
+			message: '#^Parameter \#1 \$string of function urldecode expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/ServicesController.php
+
+		-
+			message: '#^Parameter \#1 \$url of method Icinga\\Web\\Controller\\ActionController\:\:redirectNow\(\) expects Icinga\\Web\\Url\|string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/controllers/ServicesController.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\Config\\AdvancedForm\:\:createElements\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/forms/Config/AdvancedForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\Config\\\\AdvancedForm\\:\\:createElements\\(\\) has parameter \\$formData with no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\Config\\AdvancedForm\:\:createElements\(\) has parameter \$formData with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: application/forms/Config/AdvancedForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\Config\\\\BackendForm\\:\\:createElements\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\Config\\BackendForm\:\:createElements\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/forms/Config/BackendForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\Config\\\\BackendForm\\:\\:createElements\\(\\) has parameter \\$formData with no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\Config\\BackendForm\:\:createElements\(\) has parameter \$formData with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: application/forms/Config/BackendForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\TimeRangePicker\\\\CommonForm\\:\\:createElements\\(\\) has no return type specified\\.$#"
+			message: '#^Cannot cast mixed to int\.$#'
+			identifier: cast.int
 			count: 1
 			path: application/forms/TimeRangePicker/CommonForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\TimeRangePicker\\\\CommonForm\\:\\:createElements\\(\\) has parameter \\$formData with no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CommonForm\:\:createElements\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/forms/TimeRangePicker/CommonForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\TimeRangePicker\\\\CommonForm\\:\\:createSelect\\(\\) should return Zend_Form_Element_Select but returns Zend_Form_Element\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CommonForm\:\:createElements\(\) has parameter \$formData with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: application/forms/TimeRangePicker/CommonForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\TimeRangePicker\\\\CommonForm\\:\\:formToUrl\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CommonForm\:\:createSelect\(\) should return Zend_Form_Element_Select but returns Zend_Form_Element\.$#'
+			identifier: return.type
 			count: 1
 			path: application/forms/TimeRangePicker/CommonForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\TimeRangePicker\\\\CommonForm\\:\\:urlToForm\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CommonForm\:\:formToUrl\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/forms/TimeRangePicker/CommonForm.php
 
 		-
-			message: "#^Offset \\(int\\|string\\) does not exist on array\\<string\\>\\|null\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CommonForm\:\:urlToForm\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/forms/TimeRangePicker/CommonForm.php
 
 		-
-			message: "#^Cannot access property \\$class on Zend_Form_Element\\|null\\.$#"
+			message: '#^Offset \(int\|string\) might not exist on array\<string\>\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: application/forms/TimeRangePicker/CommonForm.php
+
+		-
+			message: '#^Property Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CommonForm\:\:\$defaultFormData \(array\<string\>\|null\) does not accept array\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: application/forms/TimeRangePicker/CommonForm.php
+
+		-
+			message: '#^Binary operation "\." between mixed and ''T'' results in an error\.$#'
+			identifier: binaryOp.invalid
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Cannot call method getDecorators\\(\\) on Zend_Form_DisplayGroup\\|null\\.$#"
+			message: '#^Binary operation "\." between non\-falsy\-string and mixed results in an error\.$#'
+			identifier: binaryOp.invalid
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Cannot call method getElements\\(\\) on Zend_Form_DisplayGroup\\|null\\.$#"
+			message: '#^Cannot access property \$class on Zend_Form_Element\|null\.$#'
+			identifier: property.nonObject
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Cannot call method setDecorators\\(\\) on Zend_Form_DisplayGroup\\|null\\.$#"
+			message: '#^Cannot call method getDecorators\(\) on Zend_Form_DisplayGroup\|null\.$#'
+			identifier: method.nonObject
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Cannot call method setTimezone\\(\\) on DateTime\\|false\\.$#"
+			message: '#^Cannot call method getElements\(\) on Zend_Form_DisplayGroup\|null\.$#'
+			identifier: method.nonObject
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Cannot call method setValue\\(\\) on Zend_Form_Element\\|null\\.$#"
+			message: '#^Cannot call method setDecorators\(\) on Zend_Form_DisplayGroup\|null\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: application/forms/TimeRangePicker/CustomForm.php
+
+		-
+			message: '#^Cannot call method setElement\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: application/forms/TimeRangePicker/CustomForm.php
+
+		-
+			message: '#^Cannot call method setTimezone\(\) on DateTime\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: application/forms/TimeRangePicker/CustomForm.php
+
+		-
+			message: '#^Cannot call method setValue\(\) on Zend_Form_Element\|null\.$#'
+			identifier: method.nonObject
 			count: 2
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\TimeRangePicker\\\\CustomForm\\:\\:createElements\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CustomForm\:\:createElements\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\TimeRangePicker\\\\CustomForm\\:\\:createElements\\(\\) has parameter \\$formData with no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CustomForm\:\:createElements\(\) has parameter \$formData with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\TimeRangePicker\\\\CustomForm\\:\\:groupDateTime\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CustomForm\:\:groupDateTime\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Forms\\\\TimeRangePicker\\\\CustomForm\\:\\:urlToForm\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Forms\\TimeRangePicker\\CustomForm\:\:urlToForm\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Parameter \\#2 \\$datetime of static method DateTime\\:\\:createFromFormat\\(\\) expects string, mixed given\\.$#"
+			message: '#^Parameter \#1 \$actualDecorator of method Icinga\\Module\\Graphite\\Web\\Form\\Decorator\\Proxy\:\:setActualDecorator\(\) expects Zend_Form_Decorator_Interface, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Parameter \\#2 \\$subject of function preg_match expects string, mixed given\\.$#"
+			message: '#^Parameter \#2 \$datetime of static method DateTime\:\:createFromFormat\(\) expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: application/forms/TimeRangePicker/CustomForm.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Chart\\:\\:serveImage\\(\\) has no return type specified\\.$#"
+			message: '#^Parameter \#2 \$subject of function preg_match expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: application/forms/TimeRangePicker/CustomForm.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\Chart\:\:serveImage\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Graphing/Chart.php
 
 		-
-			message: "#^Call to an undefined method ipl\\\\Stdlib\\\\Filter\\\\Rule\\:\\:getColumn\\(\\)\\.$#"
+			message: '#^Call to an undefined method ipl\\Stdlib\\Filter\\Rule\:\:getColumn\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Cannot access property \\$results on mixed\\.$#"
-			count: 3
+			message: '#^Cannot access property \$results on mixed\.$#'
+			identifier: property.nonObject
+			count: 4
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:addFilter\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:addFilter\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:applyFilter\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:applyFilter\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:escapeMetricStep\\(\\) should return string but returns string\\|null\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:escapeMetricStep\(\) should return string but returns string\|null\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:fetchAll\\(\\) return type has no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:fetchAll\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:fetchColumn\\(\\) return type has no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:fetchColumn\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:fetchPairs\\(\\) return type has no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:fetchOne\(\) should return string but returns mixed\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:from\\(\\) has parameter \\$fields with no value type specified in iterable type array\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:fetchPairs\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:getFilter\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:from\(\) has parameter \$fields with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:setFilter\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:getFilter\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:where\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:setFilter\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:where\\(\\) has parameter \\$condition with no type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:where\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\MetricsQuery\\:\\:where\\(\\) has parameter \\$value with no type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:where\(\) has parameter \$condition with no type specified\.$#'
+			identifier: missingType.parameter
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Parameter \\#2 \\$object of method Icinga\\\\Module\\\\Graphite\\\\Util\\\\IcingadbUtils\\:\\:resolveMacro\\(\\) expects Icinga\\\\Module\\\\Icingadb\\\\Compat\\\\CompatHost\\|Icinga\\\\Module\\\\Icingadb\\\\Compat\\\\CompatService\\|Icinga\\\\Module\\\\Icingadb\\\\Model\\\\Host\\|Icinga\\\\Module\\\\Icingadb\\\\Model\\\\Service, ipl\\\\Orm\\\\Model given\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:where\(\) has parameter \$value with no type specified\.$#'
+			identifier: missingType.parameter
 			count: 1
 			path: library/Graphite/Graphing/MetricsQuery.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Data\\\\Fetchable\\:\\:where\\(\\)\\.$#"
+			message: '#^Parameter \#1 \$array of function array_values expects array\<mixed\>, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Graphing/MetricsQuery.php
+
+		-
+			message: '#^Parameter \#1 \$array of function natsort expects array, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Graphing/MetricsQuery.php
+
+		-
+			message: '#^Parameter \#1 \$macro of method Icinga\\Module\\Graphite\\Util\\IcingadbUtils\:\:resolveMacro\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Graphing/MetricsQuery.php
+
+		-
+			message: '#^Parameter \#1 \$step of method Icinga\\Module\\Graphite\\Graphing\\MetricsQuery\:\:escapeMetricStep\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Graphing/MetricsQuery.php
+
+		-
+			message: '#^Parameter \#1 \$value of function count expects array\|Countable, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Graphing/MetricsQuery.php
+
+		-
+			message: '#^Parameter \#2 \$object of method Icinga\\Module\\Graphite\\Util\\IcingadbUtils\:\:resolveMacro\(\) expects Icinga\\Module\\Icingadb\\Compat\\CompatHost\|Icinga\\Module\\Icingadb\\Compat\\CompatService\|Icinga\\Module\\Icingadb\\Model\\Host\|Icinga\\Module\\Icingadb\\Model\\Service, ipl\\Orm\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Graphing/MetricsQuery.php
+
+		-
+			message: '#^Possibly invalid array key type mixed\.$#'
+			identifier: offsetAccess.invalidOffset
+			count: 1
+			path: library/Graphite/Graphing/MetricsQuery.php
+
+		-
+			message: '#^Call to an undefined method Icinga\\Data\\Fetchable\:\:where\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/Graphing/Template.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Template\\:\\:combineMetrics\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Graphing\\Template\:\:combineMetrics\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Graphing/Template.php
 
 		-
-			message: "#^Parameter \\#1 \\$template of class Icinga\\\\Module\\\\Graphite\\\\Util\\\\MacroTemplate constructor expects string, mixed given\\.$#"
+			message: '#^Parameter \#1 \$resolved of method Icinga\\Module\\Graphite\\Util\\MacroTemplate\:\:reverseResolve\(\) expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 2
 			path: library/Graphite/Graphing/Template.php
 
 		-
-			message: "#^PHPDoc tag @var for variable \\$options contains generic class Icinga\\\\Data\\\\ConfigObject but does not specify its types\\: TValue$#"
+			message: '#^Parameter \#1 \$template of class Icinga\\Module\\Graphite\\Util\\MacroTemplate constructor expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: library/Graphite/Graphing/Template.php
+
+		-
+			message: '#^Possibly invalid array key type mixed\.$#'
+			identifier: offsetAccess.invalidOffset
+			count: 1
+			path: library/Graphite/Graphing/Template.php
+
+		-
+			message: '#^Argument of an invalid type mixed supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
 			count: 1
 			path: library/Graphite/Graphing/Templates.php
 
 		-
-			message: "#^Parameter \\#1 \\$array of function array_unique expects array, array\\<int, string\\>\\|false given\\.$#"
+			message: '#^PHPDoc tag @var for variable \$options contains generic class Icinga\\Data\\ConfigObject but does not specify its types\: TValue$#'
+			identifier: missingType.generics
 			count: 1
 			path: library/Graphite/Graphing/Templates.php
 
 		-
-			message: "#^Parameter \\#1 \\$path of method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Templates\\:\\:loadIni\\(\\) expects string, mixed given\\.$#"
+			message: '#^Parameter \#1 \$array of function array_unique expects array, list\<string\>\|false given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Graphing/Templates.php
 
 		-
-			message: "#^Parameter \\#1 \\$template of class Icinga\\\\Module\\\\Graphite\\\\Util\\\\MacroTemplate constructor expects string, mixed given\\.$#"
+			message: '#^Parameter \#1 \$path of method Icinga\\Module\\Graphite\\Graphing\\Templates\:\:loadIni\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Graphing/Templates.php
+
+		-
+			message: '#^Parameter \#1 \$template of class Icinga\\Module\\Graphite\\Util\\MacroTemplate constructor expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 4
 			path: library/Graphite/Graphing/Templates.php
 
 		-
-			message: "#^Parameter \\#1 \\$urlParams of method Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Template\\:\\:setUrlParams\\(\\) expects array\\<Icinga\\\\Module\\\\Graphite\\\\Util\\\\MacroTemplate\\>, array\\<Icinga\\\\Module\\\\Graphite\\\\Util\\\\MacroTemplate\\|string\\> given\\.$#"
+			message: '#^Parameter \#1 \$urlParams of method Icinga\\Module\\Graphite\\Graphing\\Template\:\:setUrlParams\(\) expects array\<Icinga\\Module\\Graphite\\Util\\MacroTemplate\>, array\<Icinga\\Module\\Graphite\\Util\\MacroTemplate\|string\> given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Graphing/Templates.php
 
 		-
-			message: "#^Parameter \\#2 \\$subject of function preg_split expects string, mixed given\\.$#"
+			message: '#^Parameter \#2 \$subject of function preg_match expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Graphing/Templates.php
 
 		-
-			message: "#^Property Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Templates\\:\\:\\$defaultTemplates \\(array\\<Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Template\\>\\) does not accept array\\<array\\<array\\>\\|Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Template\\>\\.$#"
+			message: '#^Parameter \#2 \$subject of function preg_split expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Graphing/Templates.php
 
 		-
-			message: "#^Property Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Templates\\:\\:\\$templates \\(array\\<array\\<Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Template\\>\\>\\) does not accept array\\<array\\<array\\<array\\>\\|Icinga\\\\Module\\\\Graphite\\\\Graphing\\\\Template\\>\\>\\.$#"
-			count: 1
+			message: '#^Possibly invalid array key type mixed\.$#'
+			identifier: offsetAccess.invalidOffset
+			count: 4
 			path: library/Graphite/Graphing/Templates.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Application\\\\ApplicationBootstrap\\:\\:getRequest\\(\\)\\.$#"
+			message: '#^Binary operation "\." between non\-falsy\-string and mixed results in an error\.$#'
+			identifier: binaryOp.invalid
 			count: 1
 			path: library/Graphite/ProvidedHook/Icingadb/HostDetailExtension.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Application\\\\ApplicationBootstrap\\:\\:getViewRenderer\\(\\)\\.$#"
+			message: '#^Call to an undefined method Icinga\\Application\\ApplicationBootstrap\:\:getRequest\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/ProvidedHook/Icingadb/HostDetailExtension.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Web\\\\View\\:\\:protectId\\(\\)\\.$#"
+			message: '#^Call to an undefined method Icinga\\Application\\ApplicationBootstrap\:\:getViewRenderer\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/ProvidedHook/Icingadb/HostDetailExtension.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Application\\\\ApplicationBootstrap\\:\\:getRequest\\(\\)\\.$#"
+			message: '#^Call to an undefined method Icinga\\Web\\View\:\:protectId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/HostDetailExtension.php
+
+		-
+			message: '#^Cannot access property \$view on mixed\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/HostDetailExtension.php
+
+		-
+			message: '#^Cannot call method getParam\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/HostDetailExtension.php
+
+		-
+			message: '#^Cannot call method getUrl\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/HostDetailExtension.php
+
+		-
+			message: '#^Parameter \#1 \$view of method Icinga\\Module\\Graphite\\ProvidedHook\\Icingadb\\HostDetailExtension\:\:renderTimeRangePicker\(\) expects Icinga\\Web\\View, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/HostDetailExtension.php
+
+		-
+			message: '#^Binary operation "\." between non\-falsy\-string and mixed results in an error\.$#'
+			identifier: binaryOp.invalid
 			count: 1
 			path: library/Graphite/ProvidedHook/Icingadb/ServiceDetailExtension.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Application\\\\ApplicationBootstrap\\:\\:getViewRenderer\\(\\)\\.$#"
+			message: '#^Call to an undefined method Icinga\\Application\\ApplicationBootstrap\:\:getRequest\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/ProvidedHook/Icingadb/ServiceDetailExtension.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Web\\\\View\\:\\:protectId\\(\\)\\.$#"
+			message: '#^Call to an undefined method Icinga\\Application\\ApplicationBootstrap\:\:getViewRenderer\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/ProvidedHook/Icingadb/ServiceDetailExtension.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Application\\\\ApplicationBootstrap\\:\\:getRequest\\(\\)\\.$#"
+			message: '#^Call to an undefined method Icinga\\Web\\View\:\:protectId\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/ServiceDetailExtension.php
+
+		-
+			message: '#^Cannot access property \$view on mixed\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/ServiceDetailExtension.php
+
+		-
+			message: '#^Cannot call method getParam\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/ServiceDetailExtension.php
+
+		-
+			message: '#^Cannot call method getUrl\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/ServiceDetailExtension.php
+
+		-
+			message: '#^Parameter \#1 \$view of method Icinga\\Module\\Graphite\\ProvidedHook\\Icingadb\\ServiceDetailExtension\:\:renderTimeRangePicker\(\) expects Icinga\\Web\\View, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/ProvidedHook/Icingadb/ServiceDetailExtension.php
+
+		-
+			message: '#^Binary operation "\." between non\-falsy\-string and mixed results in an error\.$#'
+			identifier: binaryOp.invalid
 			count: 1
 			path: library/Graphite/ProvidedHook/Monitoring/DetailviewExtension.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Web\\\\View\\:\\:protectId\\(\\)\\.$#"
+			message: '#^Call to an undefined method Icinga\\Application\\ApplicationBootstrap\:\:getRequest\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/ProvidedHook/Monitoring/DetailviewExtension.php
 
 		-
-			message: "#^Cannot call method setWidth\\(\\) on Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\|null\\.$#"
+			message: '#^Call to an undefined method Icinga\\Web\\View\:\:protectId\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/ProvidedHook/Monitoring/DetailviewExtension.php
 
 		-
-			message: "#^Property Icinga\\\\Module\\\\Graphite\\\\Util\\\\IcingadbUtils\\:\\:\\$instance has no type specified\\.$#"
+			message: '#^Cannot call method getParam\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: library/Graphite/ProvidedHook/Monitoring/DetailviewExtension.php
+
+		-
+			message: '#^Cannot call method getUrl\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: library/Graphite/ProvidedHook/Monitoring/DetailviewExtension.php
+
+		-
+			message: '#^Cannot call method setWidth\(\) on Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\|null\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: library/Graphite/ProvidedHook/Monitoring/DetailviewExtension.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Util\\IcingadbUtils\:\:getInstance\(\) should return Icinga\\Module\\Graphite\\Util\\IcingadbUtils but returns mixed\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Util/IcingadbUtils.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Util\\\\InternalProcessTracker\\:\\:clear\\(\\) has no return type specified\\.$#"
+			message: '#^Property Icinga\\Module\\Graphite\\Util\\IcingadbUtils\:\:\$instance has no type specified\.$#'
+			identifier: missingType.property
+			count: 1
+			path: library/Graphite/Util/IcingadbUtils.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Util\\InternalProcessTracker\:\:clear\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Util/InternalProcessTracker.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Util\\\\InternalProcessTracker\\:\\:enable\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Util\\InternalProcessTracker\:\:enable\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Util/InternalProcessTracker.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Util\\\\InternalProcessTracker\\:\\:indent\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Util\\InternalProcessTracker\:\:indent\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Util/InternalProcessTracker.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Util\\\\InternalProcessTracker\\:\\:recordf\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Util\\InternalProcessTracker\:\:recordf\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Util/InternalProcessTracker.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Util\\\\InternalProcessTracker\\:\\:unindent\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Util\\InternalProcessTracker\:\:unindent\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Util/InternalProcessTracker.php
 
 		-
-			message: "#^Cannot cast mixed to int\\.$#"
+			message: '#^Parameter \#1 \$separator of function explode expects non\-empty\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Util/MacroTemplate.php
+
+		-
+			message: '#^Cannot cast mixed to int\.$#'
+			identifier: cast.int
 			count: 2
 			path: library/Graphite/Util/TimeRangePickerTools.php
 
 		-
-			message: "#^Parameter \\#2 \\$subject of function preg_match expects string, mixed given\\.$#"
+			message: '#^Parameter \#2 \$subject of function preg_match expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Util/TimeRangePickerTools.php
 
 		-
-			message: "#^Parameter \\#2 \\$value of method Icinga\\\\Web\\\\UrlParams\\:\\:set\\(\\) expects string, mixed given\\.$#"
+			message: '#^Parameter \#2 \$value of method Icinga\\Web\\UrlParams\:\:set\(\) expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Util/TimeRangePickerTools.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Controller\\\\IcingadbGraphiteController\\:\\:moduleInit\\(\\) has no return type specified\\.$#"
+			message: '#^Possibly invalid array key type mixed\.$#'
+			identifier: offsetAccess.invalidOffset
+			count: 1
+			path: library/Graphite/Util/TimeRangePickerTools.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Controller\\IcingadbGraphiteController\:\:moduleInit\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Web/Controller/IcingadbGraphiteController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Controller\\\\MonitoringAwareController\\:\\:handleFormatRequest\\(\\) has no return type specified\\.$#"
+			message: '#^Cannot call method dump\(\) on mixed\.$#'
+			identifier: method.nonObject
 			count: 1
 			path: library/Graphite/Web/Controller/MonitoringAwareController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Controller\\\\MonitoringAwareController\\:\\:handleFormatRequest\\(\\) has parameter \\$query with no type specified\\.$#"
+			message: '#^Cannot call method fetchAll\(\) on mixed\.$#'
+			identifier: method.nonObject
 			count: 1
 			path: library/Graphite/Web/Controller/MonitoringAwareController.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Controller\\\\MonitoringAwareController\\:\\:moduleInit\\(\\) has no return type specified\\.$#"
+			message: '#^Cannot call method limit\(\) on mixed\.$#'
+			identifier: method.nonObject
 			count: 1
 			path: library/Graphite/Web/Controller/MonitoringAwareController.php
 
 		-
-			message: "#^Parameter \\#1 \\$name of static method Icinga\\\\Module\\\\Monitoring\\\\Backend\\\\MonitoringBackend\\:\\:instance\\(\\) expects string\\|null, mixed given\\.$#"
+			message: '#^Cannot cast mixed to string\.$#'
+			identifier: cast.string
 			count: 1
 			path: library/Graphite/Web/Controller/MonitoringAwareController.php
 
 		-
-			message: "#^Parameter \\#1 \\$value of method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Form\\\\Validator\\\\CustomErrorMessagesValidator\\:\\:validate\\(\\) expects string, mixed given\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Controller\\MonitoringAwareController\:\:handleFormatRequest\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: library/Graphite/Web/Controller/MonitoringAwareController.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Controller\\MonitoringAwareController\:\:handleFormatRequest\(\) has parameter \$query with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: library/Graphite/Web/Controller/MonitoringAwareController.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Controller\\MonitoringAwareController\:\:moduleInit\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: library/Graphite/Web/Controller/MonitoringAwareController.php
+
+		-
+			message: '#^Parameter \#1 \$array of class ArrayIterator constructor expects array\<TKey of \(int\|string\), TValue\>, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Controller/MonitoringAwareController.php
+
+		-
+			message: '#^Parameter \#1 \$iterator of class Icinga\\Module\\Monitoring\\Data\\CustomvarProtectionIterator constructor expects Traversable\<mixed, mixed\>, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Controller/MonitoringAwareController.php
+
+		-
+			message: '#^Parameter \#1 \$name of static method Icinga\\Module\\Monitoring\\Backend\\MonitoringBackend\:\:instance\(\) expects string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Controller/MonitoringAwareController.php
+
+		-
+			message: '#^Parameter \#1 \$string of function strtolower expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Controller/MonitoringAwareController.php
+
+		-
+			message: '#^Parameter \#1 \$string of function wordwrap expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Controller/MonitoringAwareController.php
+
+		-
+			message: '#^Parameter \#2 \$subject of function preg_match expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Controller/MonitoringAwareController.php
+
+		-
+			message: '#^Parameter \#1 \$value of method Icinga\\Module\\Graphite\\Web\\Form\\Validator\\CustomErrorMessagesValidator\:\:validate\(\) expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Web/Form/Validator/CustomErrorMessagesValidator.php
 
 		-
-			message: "#^Parameter \\#1 \\$haystack of function strpos expects string, mixed given\\.$#"
+			message: '#^Parameter \#1 \$haystack of function strpos expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Web/Form/Validator/HttpUserValidator.php
 
 		-
-			message: "#^Cannot cast mixed to int\\.$#"
+			message: '#^Cannot cast mixed to int\.$#'
+			identifier: cast.int
 			count: 2
 			path: library/Graphite/Web/Widget/GraphImage.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\GraphImage\\:\\:render\\(\\) should return string but returns string\\|null\\.$#"
-			count: 1
-			path: library/Graphite/Web/Widget/GraphImage.php
-
-		-
-			message: "#^Call to an undefined method Icinga\\\\Application\\\\ApplicationBootstrap\\:\\:getRequest\\(\\)\\.$#"
+			message: '#^Call to an undefined method Icinga\\Application\\ApplicationBootstrap\:\:getRequest\(\)\.$#'
+			identifier: method.notFound
 			count: 2
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Call to an undefined method Zend_View_Abstract\\:\\:qlink\\(\\)\\.$#"
+			message: '#^Call to an undefined method Zend_View_Abstract\:\:qlink\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Call to an undefined method Zend_View_Abstract\\:\\:translate\\(\\)\\.$#"
+			message: '#^Call to an undefined method Zend_View_Abstract\:\:translate\(\)\.$#'
+			identifier: method.notFound
 			count: 3
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Cannot access offset string on mixed\\.$#"
+			message: '#^Cannot access an offset on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Comparison operation \"\\>\\=\" between int\\<0, max\\> and \\-1 is always true\\.$#"
+			message: '#^Cannot access offset string on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:forIcingadbObject\\(\\) should return static\\(Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\) but returns Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbHost\\.$#"
+			message: '#^Cannot call method getParam\(\) on mixed\.$#'
+			identifier: method.nonObject
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:forIcingadbObject\\(\\) should return static\\(Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\) but returns Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbService\\.$#"
+			message: '#^Cannot call method getParams\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Cannot call method getUrl\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Cannot call method shift\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Cannot cast mixed to int\.$#'
+			identifier: cast.int
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:forMonitoredObject\\(\\) should return static\\(Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\)\\|null but returns Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Host\\.$#"
+			message: '#^Comparison operation "\>" between \*NEVER\* and int\<1, max\> results in an error\.$#'
+			identifier: greater.invalid
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:forMonitoredObject\\(\\) should return static\\(Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\)\\|null but returns Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Service\\.$#"
+			message: '#^Empty array passed to foreach\.$#'
+			identifier: foreach.emptyArray
+			count: 2
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Instanceof between \*NEVER\* and Icinga\\Module\\Graphite\\Web\\Widget\\InlineGraphImage will always evaluate to false\.$#'
+			identifier: instanceof.alwaysFalse
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:getObscuredCheckCommandCustomVar\\(\\) should return string but returns mixed\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:forIcingadbObject\(\) should return static\(Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\) but returns Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbHost\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:getRangeFromTimeRangePicker\\(\\) should return array\\<string\\> but returns array\\<int, mixed\\>\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:forIcingadbObject\(\) should return static\(Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\) but returns Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbService\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:getRangeFromTimeRangePicker\\(\\) should return array\\<string\\> but returns array\\<int, string\\|null\\>\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:forMonitoredObject\(\) should return static\(Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\)\|null but returns Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Host\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:render\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:forMonitoredObject\(\) should return static\(Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\)\|null but returns Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Service\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Parameter \\#1 \\$array of function implode expects array\\<string\\>, array\\<int, array\\<int, array\\<string\\>\\|Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\InlineGraphImage\\|string\\>\\|string\\> given\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:getObscuredCheckCommandCustomVar\(\) should return string but returns mixed\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Parameter \\#1 \\$format of function vsprintf expects string, mixed given\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:getRangeFromTimeRangePicker\(\) should return array\<string\> but returns array\<int, mixed\>\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Part \\$relative \\(mixed\\) of encapsed string cannot be cast to string\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:getRangeFromTimeRangePicker\(\) should return array\<string\> but returns array\<int, string\|null\>\.$#'
+			identifier: return.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Part \\$view\\-\\>escape\\(\\$e\\-\\>getMessage\\(\\)\\) \\(mixed\\) of encapsed string cannot be cast to string\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:render\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Part \\$view\\-\\>escape\\(\\$view\\-\\>translate\\('Graphs assembling process record'\\)\\) \\(mixed\\) of encapsed string cannot be cast to string\\.$#"
+			message: '#^Parameter \#1 \$array of function array_intersect_assoc expects array, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Part \\$view\\-\\>escape\\(\\$view\\-\\>translate\\('No graphs found'\\)\\) \\(mixed\\) of encapsed string cannot be cast to string\\.$#"
+			message: '#^Parameter \#1 \$format of function vsprintf expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Part \\$view\\-\\>escape\\(\\\\Icinga\\\\Module\\\\Graphite\\\\Util\\\\InternalProcessTracker\\:\\:dump\\(\\)\\) \\(mixed\\) of encapsed string cannot be cast to string\\.$#"
+			message: '#^Parameter \#1 \$request of method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:getRangeFromTimeRangePicker\(\) expects Icinga\\Web\\Request, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Property Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:\\$checkCommand \\(string\\) does not accept mixed\\.$#"
+			message: '#^Parameter \#2 \$origin of static method Icinga\\Module\\Graphite\\Util\\TimeRangePickerTools\:\:copyAllRangeParameters\(\) expects Icinga\\Web\\UrlParams\|null, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Property Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:\\$obscuredCheckCommand \\(string\\|null\\) does not accept mixed\\.$#"
+			message: '#^Parameter \#2 \$string of function explode expects string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Static property Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\:\\:\\$obscuredCheckCommandCustomVar \\(string\\) does not accept mixed\\.$#"
+			message: '#^Part \$relative \(mixed\) of encapsed string cannot be cast to string\.$#'
+			identifier: encapsedStringPart.nonString
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbHost\\:\\:createHostTitle\\(\\) has no return type specified\\.$#"
+			message: '#^Part \$view\-\>escape\(\$e\-\>getMessage\(\)\) \(mixed\) of encapsed string cannot be cast to string\.$#'
+			identifier: encapsedStringPart.nonString
+			count: 1
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Part \$view\-\>escape\(\$view\-\>translate\(''Graphs assembling process record''\)\) \(mixed\) of encapsed string cannot be cast to string\.$#'
+			identifier: encapsedStringPart.nonString
+			count: 1
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Part \$view\-\>escape\(\$view\-\>translate\(''No graphs found''\)\) \(mixed\) of encapsed string cannot be cast to string\.$#'
+			identifier: encapsedStringPart.nonString
+			count: 1
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Part \$view\-\>escape\(\\Icinga\\Module\\Graphite\\Util\\InternalProcessTracker\:\:dump\(\)\) \(mixed\) of encapsed string cannot be cast to string\.$#'
+			identifier: encapsedStringPart.nonString
+			count: 1
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Property Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:\$checkCommand \(string\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 2
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Property Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:\$height \(string\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Property Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:\$obscuredCheckCommand \(string\|null\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 2
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Property Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:\$width \(string\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Static property Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\:\:\$obscuredCheckCommandCustomVar \(string\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Variable \$result in empty\(\) always exists and is always falsy\.$#'
+			identifier: empty.variable
+			count: 1
+			path: library/Graphite/Web/Widget/Graphs.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbHost\:\:createHostTitle\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs/Icingadb/IcingadbHost.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbHost\\:\\:getObjectType\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbHost\:\:getObjectType\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs/Icingadb/IcingadbHost.php
 
 		-
-			message: "#^Cannot access property \\$name on mixed\\.$#"
+			message: '#^Binary operation "\." between mixed and ''\:'' results in an error\.$#'
+			identifier: binaryOp.invalid
+			count: 1
+			path: library/Graphite/Web/Widget/Graphs/Icingadb/IcingadbService.php
+
+		-
+			message: '#^Cannot access property \$name on mixed\.$#'
+			identifier: property.nonObject
 			count: 4
 			path: library/Graphite/Web/Widget/Graphs/Icingadb/IcingadbService.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbService\\:\\:createHostTitle\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbService\:\:createHostTitle\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs/Icingadb/IcingadbService.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbService\\:\\:createServiceTitle\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbService\:\:createServiceTitle\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs/Icingadb/IcingadbService.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbService\\:\\:designedforObjectType\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbService\:\:getObjectType\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs/Icingadb/IcingadbService.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbService\\:\\:getObjectType\\(\\) has no return type specified\\.$#"
+			message: '#^Parameter \#2 \$value of method Icinga\\Web\\Url\:\:setParam\(\) expects array\|bool\|string, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: library/Graphite/Web/Widget/Graphs/Icingadb/IcingadbService.php
 
 		-
-			message: "#^Call to an undefined method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbHost\\|Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\Graphs\\\\Icingadb\\\\IcingadbService\\:\\:createServiceTitle\\(\\)\\.$#"
+			message: '#^Call to an undefined method Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbHost\|Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbService\:\:createServiceTitle\(\)\.$#'
+			identifier: method.notFound
 			count: 1
 			path: library/Graphite/Web/Widget/IcingadbGraphs.php
 
 		-
-			message: "#^Cannot call method hasResult\\(\\) on iterable\\.$#"
+			message: '#^Cannot access property \$host on mixed\.$#'
+			identifier: property.nonObject
 			count: 1
 			path: library/Graphite/Web/Widget/IcingadbGraphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\IcingadbGraphs\\:\\:assemble\\(\\) has no return type specified\\.$#"
+			message: '#^Cannot call method hasResult\(\) on iterable\.$#'
+			identifier: method.nonObject
 			count: 1
 			path: library/Graphite/Web/Widget/IcingadbGraphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\IcingadbGraphs\\:\\:createGridItem\\(\\) has no return type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\IcingadbGraphs\:\:__construct\(\) has parameter \$objects with generic class ipl\\Orm\\ResultSet but does not specify its types\: TRow$#'
+			identifier: missingType.generics
 			count: 1
 			path: library/Graphite/Web/Widget/IcingadbGraphs.php
 
 		-
-			message: "#^Method Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\IcingadbGraphs\\:\\:createGridItem\\(\\) has parameter \\$object with no type specified\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\IcingadbGraphs\:\:assemble\(\) has no return type specified\.$#'
+			identifier: missingType.return
 			count: 1
 			path: library/Graphite/Web/Widget/IcingadbGraphs.php
 
 		-
-			message: "#^Property Icinga\\\\Module\\\\Graphite\\\\Web\\\\Widget\\\\IcingadbGraphs\\:\\:\\$objects type has no value type specified in iterable type iterable\\.$#"
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\IcingadbGraphs\:\:createGridItem\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: library/Graphite/Web/Widget/IcingadbGraphs.php
+
+		-
+			message: '#^Method Icinga\\Module\\Graphite\\Web\\Widget\\IcingadbGraphs\:\:createGridItem\(\) has parameter \$object with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: library/Graphite/Web/Widget/IcingadbGraphs.php
+
+		-
+			message: '#^Parameter \#1 \$host of static method Icinga\\Module\\Icingadb\\Common\\Links\:\:host\(\) expects Icinga\\Module\\Icingadb\\Model\\Host, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Widget/IcingadbGraphs.php
+
+		-
+			message: '#^Parameter \#1 \$object of class Icinga\\Module\\Graphite\\Web\\Widget\\Graphs\\Icingadb\\IcingadbService constructor expects Icinga\\Module\\Monitoring\\Object\\MonitoredObject\|ipl\\Orm\\Model, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Widget/IcingadbGraphs.php
+
+		-
+			message: '#^Parameter \#1 \$service of static method Icinga\\Module\\Icingadb\\Common\\Links\:\:service\(\) expects Icinga\\Module\\Icingadb\\Model\\Service, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Widget/IcingadbGraphs.php
+
+		-
+			message: '#^Parameter \#2 \$host of static method Icinga\\Module\\Icingadb\\Common\\Links\:\:service\(\) expects Icinga\\Module\\Icingadb\\Model\\Host, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: library/Graphite/Web/Widget/IcingadbGraphs.php
+
+		-
+			message: '#^Property Icinga\\Module\\Graphite\\Web\\Widget\\IcingadbGraphs\:\:\$objects type has no value type specified in iterable type iterable\.$#'
+			identifier: missingType.iterableValue
 			count: 1
 			path: library/Graphite/Web/Widget/IcingadbGraphs.php
